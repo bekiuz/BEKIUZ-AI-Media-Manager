@@ -1,0 +1,46 @@
+{
+  "brand": "BEKIUZ COMPANY",
+  "handle": "@bekiuz.company",
+  "projects": [
+    {
+      "id": "aqlli-ustoz",
+      "name": "Aqlli Ustoz",
+      "category": "AI TA'LIM",
+      "headline": "O'rganishning yangi usuli",
+      "description": "O'zbek tilida AI yordamida fanlarni o'rganishga mo'ljallangan ta'lim loyihasi.",
+      "cta": "Kuzatib boring"
+    },
+    {
+      "id": "nari-ai",
+      "name": "Nari AI",
+      "category": "SUN'IY INTELLEKT",
+      "headline": "AI imkoniyatlarini kashf eting",
+      "description": "BEKIUZ ekotizimidagi sun'iy intellekt yo'nalishidagi loyiha.",
+      "cta": "Tez kunda batafsil"
+    },
+    {
+      "id": "zuxrash-ai",
+      "name": "Zuxrash AI",
+      "category": "AI ASSISTENT",
+      "headline": "Raqamli yordamchi konsepsiyasi",
+      "description": "Ovozli boshqaruv va kundalik vazifalar uchun ishlab chiqilayotgan AI yordamchi.",
+      "cta": "Rivojlanish jarayonini kuzating"
+    },
+    {
+      "id": "bekiuz-build",
+      "name": "Bekiuz Build",
+      "category": "PROPTECH",
+      "headline": "Uy qurishni rejalashtirish",
+      "description": "Uy loyihasi va qurilish xarajatlarini rejalashtirishga qaratilgan startap konsepsiyasi.",
+      "cta": "Kuzatib boring"
+    },
+    {
+      "id": "miniish",
+      "name": "MiniIsh",
+      "category": "STARTUP",
+      "headline": "G'oyadan imkoniyatga",
+      "description": "Kichik bizneslar va vazifa bajaruvchilarni bog'lashga qaratilgan platforma konsepsiyasi.",
+      "cta": "Tez kunda"
+    }
+  ]
+}
