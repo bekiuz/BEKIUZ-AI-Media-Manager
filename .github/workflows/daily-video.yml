@@ -1,0 +1,43 @@
+name: Daily Reel Draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project ID (leave blank for a random project)"
+        required: false
+        type: string
+  schedule:
+    - cron: "0 14 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  create-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Generate video draft
+        run: |
+          if [ -n "${{ inputs.project }}" ]; then
+            python media_manager.py --project "${{ inputs.project }}"
+          else
+            python media_manager.py
+          fi
+      - name: Upload video and caption
+        uses: actions/upload-artifact@v4
+        with:
+          name: bekiuz-reel-draft-${{ github.run_number }}
+          path: output/
+          if-no-files-found: error
+          retention-days: 14
